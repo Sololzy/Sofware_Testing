@@ -32,3 +32,8 @@ java -jar lib/junit-platform-console-standalone-1.9.1.jar \
 ```
 
 Kết quả mong đợi: **17/17 test pass** (6 test statement coverage, 11 test path coverage).
+
+## Notes
+
+- Statement coverage tests are present in `src/test/java/PrimeAnalyzerStatementCoverageTest.java`.
+  These tests exercise every statement inside `isPrime(int)` and `countPrimes(int[])`.
